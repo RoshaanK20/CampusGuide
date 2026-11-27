@@ -1,0 +1,7 @@
+streamlit>=1.67.0
+scikit-learn
+joblib
+numpy
+requests
+beautifulsoup4
+urllib3>=2
