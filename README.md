@@ -92,9 +92,10 @@ For subsequent updates, use `git add`, `git commit` and `git push` in the same f
 | `chatbot.py`, `intents.json` and `*.joblib` | Original intent classifier and its saved vocabulary, model and replies |
 | `assets/` | University directory snapshot, interface assets and third-party licenses |
 
-## Credits
+## Author
+Roshaan Ahmed Khan | Bachelors of Science in Artificial Intelligence
 
-The original University NLP Chatbot README credits Roshaan Ahmed Khan, BS Artificial Intelligence student. [Original intent classifier](chatbot.py)
+## License
 
 The bundled directory is derived from Hipo’s University Domains and Names Data List. Additional name lookups use the Research Organization Registry. [Hipo dataset](https://github.com/Hipo/university-domains-list) · [Directory license](assets/university-directory.LICENSE.txt) · [ROR](https://ror.org/)
 
