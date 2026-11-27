@@ -1,12 +1,12 @@
 # CampusGuide
 
 [![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit live demo](https://img.shields.io/badge/Streamlit-Live_demo-FF4B4B?logo=streamlit&logoColor=white)][(https://r20-campusguide.streamlit.app)]
+[![Streamlit live demo](https://img.shields.io/badge/Streamlit-Live_demo-FF4B4B?logo=streamlit&logoColor=white)](https://r20-campusguide.streamlit.app)
 
 CampusGuide is a Streamlit chat app for students researching universities. Ask about admissions, tuition, scholarships, contacts, or campus news. Each university lookup links to the page it used, so you can check the details for your programme and intake.
 
 ## Live demo
-(https://r20-campusguide.streamlit.app): #live-demo
+https://r20-campusguide.streamlit.app 
 
 Try asking **“What’s the latest news at SMIU?”** Open a story from the reply, then select **Summarize** to see up to three key points with the source links. To try summarization with your own material, enter a notice beginning with `Summarize this text:`.
 
